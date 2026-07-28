@@ -19,23 +19,23 @@ export default function About() {
           align="left"
         />
 
-        <div className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr] items-start">
-          <div className="glass rounded-[2.5rem] border border-white/10 p-10 shadow-glow">
-            <p className="text-smoke text-base leading-relaxed">
+        <div className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr] items-start min-w-0">
+          <div className="glass rounded-[2.5rem] border border-white/10 p-10 shadow-glow min-w-0">
+            <p className="text-smoke text-base leading-relaxed break-words whitespace-normal">
               {about.intro}
             </p>
 
             <div className="mt-10 grid gap-4 sm:grid-cols-2">
               {aboutItems.map((item) => (
-                <div key={item.label} className="rounded-3xl border border-white/10 bg-white/5 p-6">
+                <div key={item.label} className="rounded-3xl border border-white/10 bg-white/5 p-6 min-w-0">
                   <p className="text-xs uppercase tracking-[0.3em] text-smoke/70 mb-3">{item.label}</p>
-                  <p className="text-mist text-sm leading-relaxed">{item.value}</p>
+                  <p className="text-mist text-sm leading-relaxed break-words whitespace-normal">{item.value}</p>
                 </div>
               ))}
             </div>
           </div>
 
-          <div className="space-y-6 transition-all duration-700 ease-out">
+          <div className="space-y-6 transition-all duration-700 ease-out min-w-0">
             <div className="glass rounded-[2.5rem] border border-white/10 p-10 shadow-glow">
               <p className="text-xs uppercase tracking-[0.3em] text-violet-neon/80 mb-4">My approach</p>
               <ul className="space-y-4 text-smoke text-sm leading-relaxed">

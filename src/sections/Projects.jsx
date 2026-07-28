@@ -14,9 +14,9 @@ export default function Projects() {
           align="left"
         />
 
-        <div className="grid gap-8 lg:grid-cols-[1fr_0.9fr] items-start">
-          <div className="glass rounded-[2.5rem] border border-white/10 p-10 shadow-glow transition-all duration-700 ease-out">
-            <p className="text-smoke leading-relaxed">
+        <div className="grid gap-8 lg:grid-cols-[1fr_0.9fr] items-start min-w-0">
+          <div className="glass rounded-[2.5rem] border border-white/10 p-10 shadow-glow transition-all duration-700 ease-out min-w-0">
+            <p className="text-smoke leading-relaxed break-words whitespace-normal">
               These are the projects that show how I bring polished interfaces together with solid architecture.
             </p>
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
@@ -31,19 +31,19 @@ export default function Projects() {
             </div>
           </div>
 
-          <div className="grid gap-6">
+<div className="grid gap-6 min-w-0">
             {projects.map((project) => (
               <article
                 key={project.title}
-                className="glass glass-border-glow rounded-[2rem] border border-white/10 overflow-hidden hover:shadow-glow transition-shadow duration-300"
+                className="glass glass-border-glow rounded-[2rem] border border-white/10 overflow-hidden hover:shadow-glow transition-shadow duration-300 min-w-0"
               >
-                <div className="relative bg-charcoal2 p-6">
+                <div className="relative bg-charcoal2 p-6 min-w-0">
                   <div className="absolute inset-0 bg-gradient-to-br from-violet/20 via-transparent to-transparent opacity-80" />
                   <div className="relative z-10">
-                    <h3 className="font-display text-2xl font-semibold text-mist mb-2">
+                    <h3 className="font-display text-2xl font-semibold text-mist mb-2 break-words whitespace-normal">
                       {project.title}
                     </h3>
-                    <p className="text-smoke text-sm leading-relaxed">{project.description}</p>
+                    <p className="text-smoke text-sm leading-relaxed break-words whitespace-normal">{project.description}</p>
                   </div>
                 </div>
 

@@ -13,11 +13,11 @@ export default function Certifications() {
           align="left"
         />
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 min-w-0">
           {certifications.map((cert) => (
             <div
               key={cert.name}
-              className="glass rounded-[2rem] border border-white/10 p-6 hover:shadow-glow transition-shadow duration-300"
+              className="glass rounded-[2rem] border border-white/10 p-6 hover:shadow-glow transition-shadow duration-300 min-w-0"
             >
               <div className="inline-flex items-center justify-center h-12 w-12 rounded-3xl bg-violet-neon/10 text-violet-neon mb-5">
                 <HiOutlineBadgeCheck className="text-xl" />

@@ -61,7 +61,6 @@ export const skills = [
       { name: 'React', level: 92 },
       { name: 'Tailwind CSS', level: 90 },
       { name: 'Next.js', level: 80 },
-      { name: 'Framer Motion', level: 78 },
     ],
   },
   {
@@ -69,40 +68,25 @@ export const skills = [
     items: [
       { name: 'Node.js', level: 85 },
       { name: 'Express', level: 72 },
-      { name: 'REST APIs', level: 60 },
-      { name: 'GraphQL', level: 30 },
     ],
   },
   {
     category: 'Database',
     items: [
       { name: 'MongoDB', level: 64 },
-      { name: 'PostgreSQL', level: 56 },
-      { name: 'Redis', level: 30 },
     ],
   },
   {
     category: 'Languages',
     items: [
       { name: 'JavaScript', level: 90 },
-      { name: 'TypeScript', level: 50 },
       { name: 'Python', level: 74 },
-      { name: 'C++', level: 65 },
-    ],
-  },
-  {
-    category: 'AI / ML',
-    items: [
-      { name: 'LLM Integration', level: 40 },
-      { name: 'Prompt Engineering', level: 30 },
-      { name: 'scikit-learn', level: 10 },
     ],
   },
   {
     category: 'Tools',
     items: [
       { name: 'Git & GitHub', level: 90 },
-      { name: 'Docker', level: 68 },
       { name: 'Figma', level: 75 },
       { name: 'Vite', level: 85 },
     ],
@@ -118,15 +102,6 @@ export const projects = [
     image: null,
     github: 'https://github.com/beesaar/hostel-admin',
     demo: 'https://github.com/beesaar/hostel-admin',
-  },
-  {
-    title: 'Study Progress Dashboard',
-    description:
-      'A practice dashboard built with React to track topics, progress, and study milestones across coursework.',
-    tech: ['React', 'Tailwind CSS', 'JavaScript'],
-    image: null,
-    github: 'https://github.com/beesaar/study-dashboard',
-    demo: 'https://github.com/beesaar/study-dashboard',
   },
   {
     title: 'Portfolio Website',

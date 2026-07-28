@@ -26,9 +26,9 @@ export default function Skills() {
           align="left"
         />
 
-        <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-          <div className="glass rounded-[2.5rem] border border-white/10 p-10 shadow-glow transition-all duration-700 ease-out">
-            <p className="text-smoke text-base leading-relaxed">
+        <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] min-w-0">
+          <div className="glass rounded-[2.5rem] border border-white/10 p-10 shadow-glow transition-all duration-700 ease-out min-w-0">
+            <p className="text-smoke text-base leading-relaxed break-words whitespace-normal">
               I keep development environments clean, predictable, and enjoyable. This lets me ship quality interfaces faster while staying flexible to new design changes.
             </p>
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
@@ -47,7 +47,7 @@ export default function Skills() {
             {skills.map((group) => (
               <div
                 key={group.category}
-                className="glass glass-border-glow rounded-[2rem] border border-white/10 p-8 hover:shadow-glow transition-shadow duration-300"
+                className="glass glass-border-glow rounded-[2rem] border border-white/10 p-8 hover:shadow-glow transition-shadow duration-300 min-w-0"
               >
                 <h3 className="font-display text-xl font-semibold text-mist mb-6">
                   {group.category}

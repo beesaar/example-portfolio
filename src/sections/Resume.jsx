@@ -14,14 +14,14 @@ export default function Resume() {
           align="left"
         />
 
-        <div className="glass rounded-[2.5rem] border border-white/10 p-10 md:p-14 shadow-glow transition-all duration-700 ease-out">
-          <div className="grid gap-10 lg:grid-cols-[0.95fr_0.65fr] items-center">
-            <div>
+        <div className="glass rounded-[2.5rem] border border-white/10 p-10 md:p-14 shadow-glow transition-all duration-700 ease-out min-w-0">
+          <div className="grid gap-10 lg:grid-cols-[0.95fr_0.65fr] items-center min-w-0">
+            <div className="min-w-0">
               <HiOutlineDocumentText className="text-5xl text-violet-neon mb-6" />
-              <h3 className="font-display text-3xl font-semibold text-mist mb-4">
+              <h3 className="font-display text-3xl font-semibold text-mist mb-4 break-words whitespace-normal">
                 {profile.name} — Resume
               </h3>
-              <p className="text-smoke text-base leading-relaxed mb-8">
+              <p className="text-smoke text-base leading-relaxed mb-8 break-words whitespace-normal">
                 A one-page summary of my experience, skills, and education, crafted to highlight meaningful impact.
               </p>
               <ul className="space-y-4 text-smoke text-sm leading-relaxed">

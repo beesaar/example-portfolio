@@ -15,12 +15,12 @@ export default function SectionHeading({ eyebrow, title, subtitle, align = 'cent
         )}
       </div>
 
-      <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-mist text-gradient">
+      <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-mist text-gradient break-words whitespace-normal">
         {title}
       </h2>
 
       {subtitle && (
-        <p className="mt-4 max-w-2xl text-smoke text-base leading-relaxed">{subtitle}</p>
+        <p className="mt-4 max-w-2xl w-full break-words whitespace-normal text-smoke text-base leading-relaxed">{subtitle}</p>
       )}
     </div>
   );

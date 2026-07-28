@@ -13,8 +13,8 @@ export default function Hero() {
         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-obsidian/90 to-transparent" />
       </div>
 
-      <div className="relative max-w-7xl mx-auto px-6 grid gap-12 lg:grid-cols-[1.25fr_0.85fr] items-center">
-        <div className="space-y-8">
+      <div className="relative max-w-7xl mx-auto px-6 grid gap-12 lg:grid-cols-[1.25fr_0.85fr] items-center min-w-0">
+        <div className="space-y-8 min-w-0">
           <span className="inline-flex items-center gap-2 rounded-full bg-violet-neon/10 px-4 py-2 text-xs uppercase tracking-[0.3em] text-violet-neon font-semibold shadow-glow-sm">
             Refreshed layout
           </span>
@@ -36,24 +36,24 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="grid gap-4 sm:grid-cols-3">
-            <div className="glass rounded-3xl border border-white/10 p-5">
+          <div className="grid gap-4 sm:grid-cols-3 min-w-0">
+            <div className="glass rounded-3xl border border-white/10 p-5 min-w-0">
               <p className="text-xs uppercase tracking-[0.3em] text-smoke/70">Primary role</p>
-              <p className="mt-3 text-mist font-semibold">{profile.roles[0]}</p>
+              <p className="mt-3 text-mist font-semibold break-words whitespace-normal">{profile.roles[0]}</p>
             </div>
-            <div className="glass rounded-3xl border border-white/10 p-5">
+            <div className="glass rounded-3xl border border-white/10 p-5 min-w-0">
               <p className="text-xs uppercase tracking-[0.3em] text-smoke/70">Location</p>
-              <p className="mt-3 text-mist font-semibold">{profile.location}</p>
+              <p className="mt-3 text-mist font-semibold break-words whitespace-normal">{profile.location}</p>
             </div>
-            <div className="glass rounded-3xl border border-white/10 p-5">
+            <div className="glass rounded-3xl border border-white/10 p-5 min-w-0">
               <p className="text-xs uppercase tracking-[0.3em] text-smoke/70">Email</p>
-              <p className="mt-3 text-mist font-semibold">{profile.email}</p>
+              <p className="mt-3 text-mist font-semibold break-words whitespace-normal break-all">{profile.email}</p>
             </div>
           </div>
         </div>
 
-        <div className="relative transition-all duration-700 ease-out">
-          <div className="glass glass-border-glow rounded-[2.5rem] border border-white/10 p-8 shadow-glow overflow-hidden">
+        <div className="relative transition-all duration-700 ease-out min-w-0">
+          <div className="glass glass-border-glow rounded-[2.5rem] border border-white/10 p-8 shadow-glow overflow-hidden min-w-0">
             <div className="absolute -right-8 -top-8 h-40 w-40 rounded-full bg-violet-neon/15 blur-3xl" />
             <div className="relative rounded-[2rem] bg-charcoal2 p-8">
               <div className="aspect-square rounded-[2rem] bg-gradient-to-br from-violet to-violet-royal flex items-center justify-center text-5xl text-mist font-display">

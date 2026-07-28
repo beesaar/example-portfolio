@@ -47,29 +47,31 @@ export default function Contact() {
           align="left"
         />
 
-        <div className="grid gap-10 xl:grid-cols-[0.9fr_1fr]">
-          <div className="glass rounded-[2.5rem] border border-white/10 p-10 shadow-glow transition-all duration-700 ease-out">
-            <p className="text-smoke leading-relaxed">
+        <div className="grid gap-10 xl:grid-cols-[0.9fr_1fr] min-w-0">
+          <div className="glass rounded-[2.5rem] border border-white/10 p-10 shadow-glow transition-all duration-700 ease-out min-w-0">
+            <p className="text-smoke leading-relaxed break-words whitespace-normal">
               I respond quickly to thoughtful messages. Use any of the contact options below, or send a note through the form.
             </p>
-            <div className="mt-10 space-y-4">
+            <div className="mt-10 space-y-4 min-w-0">
               {contactItems.map((item) => (
                 <div
                   key={item.label}
-                  className="flex flex-col gap-3 rounded-3xl border border-white/10 bg-white/5 p-5"
+                  className="flex flex-col gap-3 rounded-3xl border border-white/10 bg-white/5 p-5 min-w-0"
                 >
-                  <div className="flex items-center gap-3 text-smoke">
-                    <span className="inline-flex h-10 w-10 items-center justify-center rounded-3xl bg-violet-neon/10 text-violet-neon">
+                  <div className="flex items-center gap-3 text-smoke min-w-0">
+                    <span className="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-3xl bg-violet-neon/10 text-violet-neon">
                       <item.icon className="text-lg" />
                     </span>
-                    <span className="uppercase tracking-[0.24em] text-xs text-smoke/70">{item.label}</span>
+                    <span className="uppercase tracking-[0.24em] text-xs text-smoke/70 break-words whitespace-normal">
+                      {item.label}
+                    </span>
                   </div>
                   {item.href ? (
-                    <a href={item.href} className="text-mist text-sm hover:text-violet-neon transition-colors">
+                    <a href={item.href} className="text-mist text-sm break-words whitespace-normal w-full hover:text-violet-neon transition-colors">
                       {item.value}
                     </a>
                   ) : (
-                    <p className="text-mist text-sm">{item.value}</p>
+                    <p className="text-mist text-sm break-words whitespace-normal w-full">{item.value}</p>
                   )}
                 </div>
               ))}
@@ -93,26 +95,32 @@ export default function Contact() {
 
           <form
             onSubmit={handleSubmit}
-            className="glass rounded-[2.5rem] border border-white/10 p-10 shadow-glow transition-all duration-700 ease-out"
+            className="glass rounded-[2.5rem] border border-white/10 p-10 shadow-glow transition-all duration-700 ease-out min-w-0"
           >
-            <div className="grid gap-5 sm:grid-cols-2">
+            <div className="grid gap-5 sm:grid-cols-2 min-w-0">
               <Field label="Name" name="name" value={form.name} onChange={handleChange} required />
               <Field label="Email" name="email" type="email" value={form.email} onChange={handleChange} required />
             </div>
-            <Field label="Subject" name="subject" value={form.subject} onChange={handleChange} required />
-            <Field
-              label="Message"
-              name="message"
-              as="textarea"
-              rows={5}
-              value={form.message}
-              onChange={handleChange}
-              required
-            />
+            <div className="mt-5 min-w-0">
+              <Field label="Subject" name="subject" value={form.subject} onChange={handleChange} required />
+            </div>
+            <div className="mt-5 min-w-0">
+              <Field
+                label="Message"
+                name="message"
+                as="textarea"
+                rows={5}
+                value={form.message}
+                onChange={handleChange}
+                required
+              />
+            </div>
 
-            <Button type="submit" loading={status === 'sending'} icon={HiOutlinePaperAirplane}>
-              {status === 'sent' ? 'Message Sent' : 'Send Message'}
-            </Button>
+            <div className="mt-6">
+              <Button type="submit" loading={status === 'sending'} icon={HiOutlinePaperAirplane}>
+                {status === 'sent' ? 'Message Sent' : 'Send Message'}
+              </Button>
+            </div>
           </form>
         </div>
       </div>
