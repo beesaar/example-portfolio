@@ -6,14 +6,13 @@
 export const profile = {
   name: 'Benson Subash',
   roles: [
-    'Full Stack Developer',
-    'React Developer',
+    'MCA Student',
+    'Web Developer',
+    'React Learner',
     'AI Enthusiast',
-    'UI/UX Designer',
-    'Software Engineer',
   ],
   tagline:
-    'I build fast, thoughtful products at the intersection of engineering and design — from idea to production.',
+    'MCA student at RIT Kottayam building modern web applications with React, JavaScript, and clean UI design.',
   location: 'Ernakulam, Kerala, India',
   email: 'bensonsubash@gmail.com',
   phone: '+91 7025088315',
@@ -36,23 +35,23 @@ export const navLinks = [
 ];
 
 export const stats = [
-  { label: 'Projects Shipped', value: 24 },
-  { label: 'Technologies', value: 18 },
-  { label: 'Years Experience', value: 3 },
-  { label: 'Certifications', value: 9 },
+  { label: 'Academic Projects', value: 4 },
+  { label: 'Technologies', value: 12 },
+  { label: 'Years of Study', value: 5 },
+  { label: 'Certifications', value: 0 },
 ];
 
 export const about = {
   intro:
-    "I'm a full stack developer who enjoys turning ambiguous problems into clean, usable software. I care as much about how an interface feels as how the system underneath performs.",
+    'I completed BCA and am now pursuing MCA at RIT Kottayam, building web applications with React, JavaScript, and responsive design.',
   education:
-    'BCA — building a strong foundation in data structures, systems design, and frontend development.',
+    'MCA — currently pursuing at RIT Kottayam with coursework in software development, algorithms, databases, and modern web technologies.',
   internship:
-    'Contributed to production React and Node codebases, shipping features end-to-end and collaborating closely with design.',
+    'Completed a software development internship at Kerala Vision, where I worked on React and Node.js development in a production environment.',
   passion:
-    'I have a passion for creating intuitive user experiences and solving complex problems with elegant solutions.',
+    'I enjoy solving problems with practical UI solutions and learning new tools that improve software quality.',
   objective:
-    'Looking to join a team that ships thoughtful, high-craft products — and to keep getting better at both engineering and design along the way.',
+    'Looking for opportunities to apply my classroom learning to real development work and grow as a software developer.',
 };
 
 export const skills = [
@@ -114,62 +113,56 @@ export const projects = [
   {
     title: 'Hostel Administration System',
     description:
-      'A full lifecycle platform for managing hostel allotments, fee tracking, and complaint resolution for students and wardens.',
+      'A student project for managing hostel allotments, fee tracking, and student requests using React and Tailwind.',
     tech: ['React', 'Node.js', 'MongoDB', 'Tailwind'],
     image: null,
-    github: 'https://github.com/yourname/hostel-admin',
-    demo: 'https://hostel-admin.demo.dev',
+    github: 'https://github.com/beesaar/hostel-admin',
+    demo: 'https://github.com/beesaar/hostel-admin',
   },
   {
-    title: 'AI Mock API Generator',
+    title: 'Study Progress Dashboard',
     description:
-      'Generates realistic mock REST APIs from a plain-language schema description, powered by an LLM backend.',
-    tech: ['React', 'Express', 'OpenAI API', 'Zod'],
+      'A practice dashboard built with React to track topics, progress, and study milestones across coursework.',
+    tech: ['React', 'Tailwind CSS', 'JavaScript'],
     image: null,
-    github: 'https://github.com/yourname/ai-mock-api',
-    demo: 'https://ai-mock-api.demo.dev',
-  },
-  {
-    title: 'Travel Community Platform',
-    description:
-      'A social platform for travelers to plan trips together, share itineraries, and discover community-vetted stays.',
-    tech: ['Next.js', 'PostgreSQL', 'Prisma', 'Framer Motion'],
-    image: null,
-    github: 'https://github.com/yourname/travel-community',
-    demo: 'https://travel-community.demo.dev',
+    github: 'https://github.com/beesaar/study-dashboard',
+    demo: 'https://github.com/beesaar/study-dashboard',
   },
   {
     title: 'Portfolio Website',
     description:
-      'This site — a cinematic, motion-forward portfolio built with React, Tailwind, and Framer Motion.',
+      'A personal portfolio site that showcases academic projects, skills, and web development learning.',
     tech: ['React', 'Vite', 'Tailwind', 'Framer Motion'],
     image: null,
-    github: 'https://github.com/yourname/portfolio',
-    demo: 'https://yourname.dev',
+    github: 'https://github.com/beesaar/portfolio',
+    demo: 'https://github.com/beesaar/portfolio',
   },
 ];
 
 export const experience = [
   {
     type: 'Education',
-    title: 'BCA',
-    org: 'Mahatma Gandhi University',
-    period: '2022 — 2025',
-    description: 'Coursework in data structures, systems design, databases, and machine learning.',
+    title: 'Master of Computer Applications (MCA)',
+    org: 'Rajagiri Institute of Technology, Kottayam',
+    period: '2025 — 2027',
+    description:
+      'Currently pursuing MCA with coursework in software development, databases, systems, and modern web technologies.',
   },
   {
     type: 'Internship',
-    title: 'Software Engineering Intern',
+    title: 'Software Development Intern',
     org: 'Kerala Vision',
     period: 'Summer 2026',
-    description: 'Built and shipped React features for a production dashboard.',
+    description:
+      'Worked on React and Node.js development for production features, collaborating with the Kerala Vision team on real software tasks.',
   },
   {
-    type: 'Freelance',
-    title: 'Freelance Full Stack Developer',
-    org: 'Self-employed',
-    period: '2026 — Present',
-    description: 'Delivered full stack web apps for small businesses, from design through deployment.',
+    type: 'Education',
+    title: 'Bachelor of Computer Applications (BCA)',
+    org: 'Mahatma Gandhi University',
+    period: '2022 — 2025',
+    description:
+      'Completed BCA with strong foundations in programming, web development, and system design.',
   },
 ];
 
